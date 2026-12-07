@@ -75,7 +75,7 @@ $('moon').onblur = cancel;
 // Moments / edit photo captions here
 // ==============================
 const captions = [
-    'A day to remember', 'A little comfort', 'My favorite', 'Just us', 'A day to remember', 'Your sweetest smile', 'Somewhere together', 'My person'
+    '♡', '♡', '♡', '♡', '♡', '♡', '♡', '♡'
 ];
 captions.forEach((c, i) => {
     let b = document.createElement('button');
@@ -178,11 +178,7 @@ $('capsule').onclick = () => {
 // Sound / edit Spotify track IDs here
 // ==============================
 const tracks = [{
-        id: '5TpPSTItCwtZ8Sltr3vdzm', label: 'Last night on earth'
-    }, {
-        id: '3Ku0VYAQ4b6IomnonhjdVv', label: 'Rearrange my world'
-    }, {
-        id: '577MNC3o3L0lNIzx9abqOk', label: 'Thank you for loving me'
+        id: '1fDFHXcykq4iw8Gg7s5hG9', label: 'About You'
     }];
 function selectTrack(t) {
     $('player').src = 'https://open.spotify.com/embed/track/' + t.id + '?theme=0';
